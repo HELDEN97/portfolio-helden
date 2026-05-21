@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1000" cy="80" r="230" fill="#14b8a6" opacity=".25"/>
+  <circle cx="160" cy="520" r="260" fill="#60a5fa" opacity=".18"/>
+  <text x="90" y="245" fill="#ffffff" font-family="Arial, sans-serif" font-size="72" font-weight="900">Helden Mbemba Silaho</text>
+  <text x="92" y="330" fill="#bfdbfe" font-family="Arial, sans-serif" font-size="38" font-weight="700">Chef de projet IT · Delivery · AMOA · Agile</text>
+  <text x="92" y="430" fill="#ffffff" opacity=".82" font-family="Arial, sans-serif" font-size="30">Transformer les besoins métiers en solutions digitales fiables.</text>
+</svg>
